@@ -1,0 +1,60 @@
+*{
+    font-family: 'poppins',sans-serif;
+  }
+  .hr{
+    border: 0;
+   height: 2px;
+   background-color: black;
+   opacity: 1;
+
+  }
+  .text-justify{
+    text-align: justify;
+  }
+  input::placeholder{
+    color: red!important;
+  }
+  .bg-rl{
+    background-color: rgb(225, 229, 248);
+  }
+  .bg-transparent{
+    background-color: transparent;
+    border: none;
+  }
+  .border-left-light{
+    border-left: 5px solid white;
+  }
+  .f-e{
+    font-family: 'Times New Roman', Times, serif;
+  }
+  #about
+{
+  height: 260px;
+  background-image: linear-gradient(rgba(0, 0, 170, 0.2),rgba(0, 0, 235, 0.6)),url('../images/9.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+#about h1{
+    padding-top: 80px;
+}
+
+
+/* card */
+
+.mycard:hover{
+  margin-top: -30px;
+  transition: 0.6s ease;
+}
+
+.zoom-in div{
+  overflow: hidden;
+  
+}
+
+.zoom-in:hover div img{
+    transform: scale(1.2);
+    transition: 0.6s ease;
+}
+
+
+
